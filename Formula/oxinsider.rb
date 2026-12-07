@@ -2,8 +2,8 @@
 class Oxinsider < Formula
   desc "Official CLI and MCP server for 0xinsider Polymarket sports analytics"
   homepage "https://0xinsider.com/developers"
-  url "https://registry.npmjs.org/@0xinsider/mcp/-/mcp-3.29.4.tgz"
-  sha256 "df5c7929806811348c65a34d4dc2208a4430573ca46d41bba2bdd376d2e3ebfa"
+  url "https://registry.npmjs.org/@0xinsider/mcp/-/mcp-3.29.5.tgz"
+  sha256 "cbcaaa4696acedfb66babe6a7dc50ee2bf877a6387b795b56cd5dbf0cd1a85d4"
   license "MIT"
 
   depends_on "node"
